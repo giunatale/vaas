@@ -20,7 +20,7 @@ replace (
 require (
 	cosmossdk.io/log v1.6.1
 	github.com/allinbits/vaas/app v0.0.0-00010101000000-000000000000
-	github.com/cometbft/cometbft v0.38.23
+	github.com/cometbft/cometbft v0.38.25
 	github.com/cosmos/cosmos-db v1.1.3
 	github.com/cosmos/cosmos-sdk v0.500.0
 	github.com/stretchr/testify v1.12.1
